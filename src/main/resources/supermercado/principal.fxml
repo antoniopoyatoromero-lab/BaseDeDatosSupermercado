@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane stylesheets="@estilos.css" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="supermercado.controller.PrincipalController">
+    <top>
+        <VBox styleClass="cabecera">
+            <Label text="Supermercado" styleClass="titulo"/>
+            <Label text="Gestión de productos, clientes y compras" styleClass="subtitulo"/>
+        </VBox>
+    </top>
+    <center>
+        <TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE">
+            <Tab text="Productos" onSelectionChanged="#cambiarPestana">
+                <fx:include fx:id="productos" source="productos.fxml"/>
+            </Tab>
+            <Tab text="Clientes" onSelectionChanged="#cambiarPestana">
+                <fx:include fx:id="clientes" source="clientes.fxml"/>
+            </Tab>
+            <Tab text="Compras" onSelectionChanged="#cambiarPestana">
+                <fx:include fx:id="compras" source="compras.fxml"/>
+            </Tab>
+            <Tab text="Consultas" onSelectionChanged="#cambiarPestana">
+                <fx:include fx:id="consultas" source="consultas.fxml"/>
+            </Tab>
+        </TabPane>
+    </center>
+    <bottom>
+        <HBox styleClass="barra-estado">
+            <padding><Insets top="4" right="10" bottom="4" left="10"/></padding>
+            <Label fx:id="lblConexion"/>
+        </HBox>
+    </bottom>
+</BorderPane>

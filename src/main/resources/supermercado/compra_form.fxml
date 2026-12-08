@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="12" prefWidth="620" styleClass="formulario" stylesheets="@estilos.css" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="supermercado.controller.CompraFormController">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+    <GridPane hgap="10" vgap="8">
+        <Label text="Cliente:" GridPane.rowIndex="0"/>
+        <ComboBox fx:id="boxCliente" prefWidth="220" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Label text="Fecha:" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <DatePicker fx:id="dateFecha" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+        <Label text="Nº de caja:" GridPane.rowIndex="1"/>
+        <TextField fx:id="txtCaja" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <Label text="Empleado:" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+        <TextField fx:id="txtEmpleado" GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+    </GridPane>
+    <VBox fx:id="panelProductos" spacing="8">
+        <Separator/>
+        <HBox spacing="8" alignment="CENTER_LEFT">
+            <Label text="Producto:"/>
+            <ComboBox fx:id="boxProducto" prefWidth="260"/>
+            <Label text="Cantidad:"/>
+            <TextField fx:id="txtCantidad" prefWidth="60"/>
+            <Button text="Añadir" onAction="#anadirProducto"/>
+        </HBox>
+        <TableView fx:id="tablaLineas" prefHeight="220">
+            <columns>
+                <TableColumn fx:id="colProducto" text="Producto" prefWidth="260"/>
+                <TableColumn fx:id="colCantidad" text="Cantidad" prefWidth="80"/>
+                <TableColumn fx:id="colPrecioUnidad" text="Precio ud. (€)" prefWidth="110"/>
+                <TableColumn fx:id="colSubtotal" text="Subtotal (€)" prefWidth="110"/>
+            </columns>
+        </TableView>
+        <Button text="Quitar producto seleccionado" styleClass="boton-peligro" onAction="#quitarProducto"/>
+    </VBox>
+    <HBox spacing="8" alignment="CENTER_RIGHT">
+        <Label fx:id="lblTotal" text="Total: 0,00 €" styleClass="total"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Guardar" onAction="#guardar" defaultButton="true"/>
+        <Button text="Cancelar" onAction="#cerrarVentana" cancelButton="true"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copiar este archivo como connection.xml y rellenar la contraseña de MySQL -->
+<connection>
+    <server>localhost</server>
+    <port>3306</port>
+    <dataBase>supermercado</dataBase>
+    <user>root</user>
+    <password></password>
+</connection>

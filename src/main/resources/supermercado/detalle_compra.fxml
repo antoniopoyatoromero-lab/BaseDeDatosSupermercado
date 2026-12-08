@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="10" prefWidth="620" styleClass="formulario" stylesheets="@estilos.css" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="supermercado.controller.DetalleCompraController">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+    <Label fx:id="lblCabecera" styleClass="etiqueta-seccion"/>
+    <TableView fx:id="tablaLineas" prefHeight="260">
+        <columns>
+            <TableColumn fx:id="colProducto" text="Producto" prefWidth="260"/>
+            <TableColumn fx:id="colCantidad" text="Cantidad" prefWidth="80"/>
+            <TableColumn fx:id="colPrecioUnidad" text="Precio ud. (€)" prefWidth="110"/>
+            <TableColumn fx:id="colSubtotal" text="Subtotal (€)" prefWidth="110"/>
+        </columns>
+    </TableView>
+    <HBox spacing="8" alignment="CENTER_RIGHT">
+        <Label fx:id="lblTotal" styleClass="total"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Cerrar" onAction="#cerrarVentana" cancelButton="true" defaultButton="true"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="10" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="supermercado.controller.ClientesController">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+    <HBox spacing="8" alignment="CENTER_LEFT" styleClass="panel-filtros">
+        <Label text="Nombre:"/>
+        <TextField fx:id="txtBuscar" prefWidth="200" promptText="Contiene..."/>
+        <Button text="Buscar" onAction="#buscar" defaultButton="true"/>
+    </HBox>
+    <TableView fx:id="tablaClientes" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="250"/>
+            <TableColumn fx:id="colEdad" text="Edad" prefWidth="80"/>
+            <TableColumn fx:id="colFechaAcceso" text="Fecha de acceso" prefWidth="150"/>
+        </columns>
+        <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+    </TableView>
+    <HBox spacing="8">
+        <Button text="Nuevo cliente" styleClass="boton-principal" onAction="#nuevoCliente"/>
+        <Button text="Editar" onAction="#editarCliente"/>
+        <Button text="Borrar" styleClass="boton-peligro" onAction="#borrarCliente"/>
+        <Button text="Ver sus compras" onAction="#verCompras"/>
+    </HBox>
+</VBox>

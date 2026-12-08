@@ -1,0 +1,158 @@
+/* ===== Estilos de la aplicación Supermercado ===== */
+.root {
+    -color-primario: #2e7d32;
+    -color-primario-oscuro: #1b5e20;
+    -color-acento: #ff8f00;
+    -color-peligro: #c62828;
+    -color-fondo: #f4f6f8;
+    -color-borde: #dde3e8;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: -color-fondo;
+}
+
+/* ----- Cabecera ----- */
+.cabecera {
+    -fx-background-color: linear-gradient(to right, -color-primario-oscuro, -color-primario);
+    -fx-padding: 14 20 14 20;
+}
+.titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+.subtitulo {
+    -fx-text-fill: #c8e6c9;
+    -fx-font-size: 12px;
+}
+
+/* ----- Barra de estado ----- */
+.barra-estado {
+    -fx-background-color: white;
+    -fx-border-color: -color-borde transparent transparent transparent;
+    -fx-padding: 5 12 5 12;
+}
+.barra-estado .label { -fx-text-fill: #546e7a; -fx-font-size: 12px; }
+
+/* ----- Pestañas ----- */
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: transparent;
+    -fx-padding: 6 18 6 18;
+    -fx-background-radius: 0;
+}
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent -color-borde transparent;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab .tab-label {
+    -fx-text-fill: #607d8b;
+    -fx-font-weight: bold;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected {
+    -fx-border-color: transparent transparent -color-primario transparent;
+    -fx-border-width: 0 0 3 0;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .tab-label {
+    -fx-text-fill: -color-primario;
+}
+.tab-pane:focused > .tab-header-area > .headers-region > .tab:selected .focus-indicator {
+    -fx-border-color: transparent;
+}
+
+/* ----- Panel de filtros ----- */
+.panel-filtros {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 8;
+    -fx-padding: 10 12 10 12;
+}
+
+/* ----- Botones ----- */
+.button {
+    -fx-background-color: white;
+    -fx-border-color: #b0bec5;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #37474f;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+.button:hover { -fx-background-color: #eceff1; }
+.button:pressed { -fx-background-color: #cfd8dc; }
+
+.boton-principal, .button:default {
+    -fx-background-color: -color-primario;
+    -fx-border-color: -color-primario;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.boton-principal:hover, .button:default:hover {
+    -fx-background-color: -color-primario-oscuro;
+}
+.boton-peligro {
+    -fx-background-color: white;
+    -fx-border-color: -color-peligro;
+    -fx-text-fill: -color-peligro;
+}
+.boton-peligro:hover {
+    -fx-background-color: -color-peligro;
+    -fx-text-fill: white;
+}
+
+/* ----- Campos de texto ----- */
+.text-field, .combo-box, .date-picker {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #cfd8dc;
+    -fx-background-color: white;
+}
+.text-field:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: -color-primario;
+}
+.date-picker > .text-field { -fx-border-color: transparent; }
+
+/* ----- Tablas ----- */
+.table-view, .list-view {
+    -fx-background-color: white;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 2;
+}
+.table-view .column-header-background {
+    -fx-background-color: #e8f5e9;
+    -fx-background-radius: 8 8 0 0;
+}
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent #c8e6c9 transparent transparent;
+    -fx-padding: 6 0 6 0;
+}
+.table-view .column-header .label {
+    -fx-text-fill: -color-primario-oscuro;
+    -fx-font-weight: bold;
+}
+.table-row-cell { -fx-cell-size: 30px; -fx-background-color: white; }
+.table-row-cell:odd { -fx-background-color: #f9fbf9; }
+.table-row-cell:hover { -fx-background-color: #f1f8e9; }
+.table-row-cell:selected { -fx-background-color: -color-primario; }
+.table-row-cell:selected .table-cell { -fx-text-fill: white; }
+.table-view .table-cell { -fx-border-color: transparent; -fx-padding: 0 8 0 8; }
+.list-cell:selected { -fx-background-color: -color-primario; -fx-text-fill: white; }
+
+/* ----- Textos ----- */
+.etiqueta-seccion {
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-primario-oscuro;
+}
+.total {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-primario-oscuro;
+}
+.error-conexion { -fx-text-fill: -color-peligro; -fx-font-weight: bold; }
+
+/* ----- Formularios ----- */
+.formulario { -fx-background-color: white; }
+.formulario .label { -fx-text-fill: #455a64; }
