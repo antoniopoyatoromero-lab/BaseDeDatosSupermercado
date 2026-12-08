@@ -1,6 +1,6 @@
 # BaseDeDatosSupermercado
 
-Aplicación de escritorio para gestionar un supermercado: productos, clientes y compras. Está hecha con JavaFX y usa JDBC y el patrón MVC.
+Aplicación de escritorio para gestionar un supermercado: Controla los productos, los clientes y las compras. 
 
 # Instalación 🔧
 
