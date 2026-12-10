@@ -21,3 +21,8 @@ Aplicación de escritorio para gestionar un supermercado: Controla los productos
 # Autores ✒️
 
 Creado por Antonio Poyato Romero, Iván Berral Jiménez y Daniel Guinot Carrasco
+
+# Porcentajes
+* Antonio Poyato = 35%
+* Daniel Guinot = 32.5%
+* Ivan Berral = 32.5%
